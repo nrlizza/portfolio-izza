@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Portfolio Izza</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav class="sub-navbar">
+  <div class="sub-nav-container">
+    <a href="Home.html" class="sub-nav-logo">
+      <img src="../assets/logo.png" alt="logo">
+      <div class="sub-nav-info">
+        <h2>Nurul Izza</h2>
+        <p>Student & Junior Fullstack & Mobile Developer</p>
+      </div>
+    </a>
+
+    <div class="sub-nav-menu">
+      <a href="Home.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="Portfolio.html">Portfolio</a>
+      <a href="Contact.html" class="active">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<section class="contact-section">
+  <div class="contact-heading-wrap">
+    <h1 class="contact-heading">Contact Me</h1>
+  </div>
+
+  <div class="contact-card">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <h2>Let's Connect</h2>
+        <p>Ready to bring your ideas to life? Let's discuss your next project!</p>
+
+        <div class="contact-list">
+          <a href="mailto:izzanurul215@gmail.com" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <span class="contact-text">
+              <strong>Email</strong>
+              <small>izzanurul215@gmail.com</small>
+            </span>
+          </a>
+
+          <a href="https://wa.me/6282312349525" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">☎</span>
+            <span class="contact-text">
+              <strong>Phone</strong>
+              <small>+62 823 1234 9525</small>
+            </span>
+          </a>
+
+          <div class="contact-item static">
+            <span class="contact-icon" aria-hidden="true">⌂</span>
+            <span class="contact-text">
+              <strong>Location</strong>
+              <small>Jakarta, Indonesia</small>
+            </span>
+          </div>
+
+          <a href="https://linkedin.com/in/nrlizza" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">in</span>
+            <span class="contact-text">
+              <strong>LinkedIn</strong>
+              <small>nrlizza</small>
+            </span>
+          </a>
+
+          <a href="https://www.instagram.com/nuruliizzaaaa?igsh=NXExa3Z5OGdmbTdn&utm_source=qr" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <span class="contact-icon" aria-hidden="true">◎</span>
+            <span class="contact-text">
+              <strong>Instagram</strong>
+              <small>nuruliizzaaaa</small>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm">  <!-- HAPUS method & action -->
+  <label class="field-wrap">
+    <input name="nama" type="text" placeholder="Your Name" required>
+  </label>
+
+  <label class="field-wrap">
+    <input name="email" type="email" placeholder="Your Email" required>
+  </label>
+
+  <label class="field-wrap">
+    <textarea name="pesan" rows="6" placeholder="Your Message" required></textarea>
+  </label>
+
+  <button type="submit" class="contact-submit">Send Message</button>
+</form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="../assets/logo-footer.png" alt="logo">
+        <h2>Nurul Izza</h2>
+      </div>
+
+      <p class="footer-desc">
+        Creating impactful digital experiences through design, development, and innovation.
+      </p>
+
+      <div class="footer-social">
+        <a href="#">🌐</a>
+        <a href="#">💼</a>
+        <a href="#">📷</a>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-links">
+
+      <!-- Pages -->
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-list">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Portfolio.html">Portfolio</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Portfolio -->
+      <div>
+        <h3>Portfolio</h3>
+        <ul class="footer-list">
+          <li><a href="Portfolio.html">Projects</a></li>
+          <li><a href="Portfolio.html">Certificates</a></li>
+          <li><a href="Portfolio.html">Tech Stack</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3>Contact</h3>
+        <ul class="footer-list">
+          <li><a href="Contact.html">Get in Touch</a></li>
+          <li><a href="mailto:izzanurul215@gmail.com">Email Me</a></li>
+          <li><a href="https://linkedin.com/in/nrlizza" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/nuruliizzaaaa?igsh=NXExa3Z5OGdmbTdn&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+      
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © 2026 Nurul Izza. All rights reserved.
+  </div>
+</footer>
+
+<script>
+const form = document.getElementById("contactForm");
+
+if (!form) {
+  console.error("Form tidak ditemukan!");
+} else {
+  form.addEventListener("submit", function(e) {
+        console.log("Form submitted! Preventing default...");
+        e.preventDefault(); // Mencegah submit biasa
+        e.stopPropagation(); // Tambahan untuk mencegah bubbling
+        
+        const formData = new FormData(form);
+        
+        // Debug: tampilkan data yang dikirim
+        for (let pair of formData.entries()) {
+            console.log(pair[0] + ': ' + pair[1]);
+        }
+        
+        // Gunakan path absolut dari root
+        fetch("/Portfolio-Izza/php/process.php", {
+            method: "POST",
+            body: formData,
+            headers: {
+                'X-Requested-With': 'XMLHttpRequest' // Tambahan untuk identifikasi AJAX
+            }
+        })
+        .then(response => {
+            console.log("Response status:", response.status);
+            if (!response.ok) {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+            return response.json();
+        })
+        .then(data => {
+            console.log("INI RESPONSE:", data); // ← Sekarang muncul di Console, bukan halaman
+            
+            if (data.success) {
+                alert("✅ " + data.message);
+            form.reset(); // Reset form setelah sukses
+
+            // Redirect ke halaman sukses setelah submit via fetch selesai
+            //window.location.href = "/Portfolio-Izza/php/sucsess.php?status=success";
+            } else {
+                alert("❌ " + data.message);
+            }
+        })
+        .catch(error => {
+            console.error("Fetch error:", error);
+            alert("Terjadi kesalahan: " + error.message);
+        });
+        
+        return false; // Double protection
+    });
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Izza</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="portfolio-page">
+
+<main class="portfolio-shell">
+  <nav class="sub-navbar">
+    <div class="sub-nav-container">
+      <a href="Home.html" class="sub-nav-logo">
+        <img src="../assets/logo.png" alt="logo">
+        <div class="sub-nav-info">
+          <h2>Nurul Izza</h2>
+          <p>Student & Junior Fullstack & Mobile Developer</p>
+        </div>
+      </a>
+
+      <div class="sub-nav-menu">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Portfolio.html" class="active">Portfolio</a>
+        <a href="Contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="portfolio-section">
+
+<div class="portfolio-container">
+
+  <div class="portfolio-title">
+    <h1>Portfolio Showcase</h1>
+    <p>Explore my journey through projects, certifications, and technical expertise.</p>
+  </div>
+
+  <div class="portfolio-switch">
+    <input type="radio" name="portfolio-tab" id="projects-tab" checked>
+    <input type="radio" name="portfolio-tab" id="certificates-tab">
+    <input type="radio" name="portfolio-tab" id="techstack-tab">
+    <input type="radio" name="project-page" id="project-page-1" checked>
+    <input type="radio" name="project-page" id="project-page-2">
+    <input type="radio" name="cert-page" id="cert-page-1" checked>
+    <input type="radio" name="cert-page" id="cert-page-2">
+
+    <div class="portfolio-tabs">
+      <label class="portfolio-tab" for="projects-tab">📁 Projects</label>
+      <label class="portfolio-tab" for="certificates-tab">🏆 Certificates</label>
+      <label class="portfolio-tab" for="techstack-tab">🛠 Tech Stack</label>
+    </div>
+
+  <div class="portfolio-panel panel-projects">
+    <div class="portfolio-grid project-page project-page-1">
+      <div class="portfolio-card">
+        <img src="../assets/ImageProject/1.png" alt="Project 1">
+        <h3>Website Portfolio</h3>
+        <p>“A personal website that showcases projects, skills, and experiences in a clear, organized, and visually appealing way</p>
+        <div class="portfolio-card-buttons">
+          <a href="#video-modal-1" class="portfolio-btn pink">▶ Live Demo</a>
+          <a href="https://github.com/nrlizza/infolomba-fe" target="_blank" rel="noopener noreferrer" class="portfolio-btn purple">Code ↗</a>
+        </div>
+      </div>
+
+      <div class="portfolio-card">
+        <img src="../assets/ImageProject/2.png" alt="Project 2">
+        <h3>Website Edvent</h3>
+        <p>A platform to manage competitions, including participant registration, submissions, and all activities efficiently.</p>
+        <div class="portfolio-card-buttons">
+          <a href="#video-modal-2" class="portfolio-btn pink">▶ Live Demo</a>
+          <a href="https://github.com/nrlizza/infolomba-fe" target="_blank" rel="noopener noreferrer" class="portfolio-btn purple">Code ↗</a>
+        </div>
+      </div>
+
+      <div class="portfolio-card">
+       <img src="../assets/ImageProject/3.jpeg" alt="Project 3">
+        <h3>Masak Yuk App</h3>
+        <p>A recipe application that helps users find, save, and organize food recipes, making cooking more practical and enjoyable.</p>
+        <div class="portfolio-card-buttons">
+          <a href="#video-modal-3" class="portfolio-btn pink">▶ Live Demo</a>
+          <a href="https://github.com/nrlizza/MasakYuk" target="_blank" rel="noopener noreferrer" class="portfolio-btn purple">Code ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-grid project-page project-page-2">
+    </div>
+  </div>
+
+  <!-- CERTIFICATE  -->
+  <div class="portfolio-panel panel-certificates">
+    <div class="portfolio-grid certificates-grid cert-page cert-page-1">
+      <a href="#cert-modal-1" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/1.png" alt="Certificate 1"></a>
+      <a href="#cert-modal-2" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/2.jpeg" alt="Certificate 2"></a>
+      <a href="#cert-modal-3" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/3.png" alt="Certificate 3"></a>
+      <a href="#cert-modal-4" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/4.png" alt="Certificate 4"></a>
+      <a href="#cert-modal-5" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/5.png" alt="Certificate 5"></a>
+      <a href="#cert-modal-6" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/6.png" alt="Certificate 6"></a>
+    </div>
+
+    <div class="portfolio-grid certificates-grid cert-page cert-page-2">
+      <a href="#cert-modal-7" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/7.PNG" alt="Certificate 7"></a>
+      <a href="#cert-modal-8" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/8.jpeg" alt="Certificate 8"></a>
+      <a href="#cert-modal-9" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/9.png" alt="Certificate 9"></a>
+      <a href="#cert-modal-10" class="portfolio-card certificate-card"><img src="../assets/ImageCertificates/10.png" alt="Certificate 10"></a>
+    </div>
+  </div>
+
+  <div class="portfolio-panel panel-techstack">
+    <div class="tech-table-wrap">
+      <table class="tech-stack-table">
+        <thead>
+          <tr>
+            <th scope="col">Teknologi</th>
+            <th scope="col">Kategori</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/html.png" alt="HTML"></th>
+            <td><span class="tech-badge tech-badge-frontend">Frontend</span></td>
+            <td><span class="tech-level" aria-label="HTML level 5 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/css.png" alt="CSS"></th>
+            <td><span class="tech-badge tech-badge-frontend">Frontend</span></td>
+            <td><span class="tech-level" aria-label="CSS level 4 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/js.png" alt="JavaScript"></th>
+            <td><span class="tech-badge tech-badge-frontend">Frontend</span></td>
+            <td><span class="tech-level" aria-label="JavaScript level 4 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/vue-js.png" alt="Vue.js"></th>
+            <td><span class="tech-badge tech-badge-frontend">Frontend</span></td>
+            <td><span class="tech-level" aria-label="Vue.js level 3 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/nodeJs.png" alt="Node.js"></th>
+            <td><span class="tech-badge tech-badge-backend">Backend</span></td>
+            <td><span class="tech-level" aria-label="Node.js level 3 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/express.png" alt="Express.js"></th>
+            <td><span class="tech-badge tech-badge-backend">Backend</span></td>
+            <td><span class="tech-level" aria-label="Express.js level 3 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/PostgreSQL.png" alt="PostgreSQL"></th>
+            <td><span class="tech-badge tech-badge-database">Database</span></td>
+            <td><span class="tech-level" aria-label="PostgreSQL level 3 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/Supabase.png" alt="Supabase"></th>
+            <td><span class="tech-badge tech-badge-database">Database</span></td>
+            <td><span class="tech-level" aria-label="Supabase level 2 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></span></td>
+          </tr>
+          <tr>
+            <th scope="row"><img class="tech-logo" src="../assets/LogoTeachStack/flutter.png" alt="Flutter"></th>
+            <td><span class="tech-badge tech-badge-mobile">Mobile</span></td>
+            <td><span class="tech-level" aria-label="Flutter level 2 dari 5"><span class="dot active"></span><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="portfolio-pagination pagination-projects single-page">
+    <label for="project-page-1" class="page-nav" aria-label="Previous page">«</label>
+    <span class="page-indicator projects" aria-live="polite"></span>
+    <label for="project-page-2" class="page-nav" aria-label="Next page">»</label>
+  </div>
+
+  <div class="portfolio-pagination pagination-certificates">
+    <label for="cert-page-1" class="page-nav" aria-label="Previous page">«</label>
+    <span class="page-indicator certificates" aria-live="polite"></span>
+    <label for="cert-page-2" class="page-nav" aria-label="Next page">»</label>
+  </div>
+   
+  </div>
+
+</div>
+
+
+  </section>
+</main>
+
+<!-- ===== MODALS SECTION ===== -->
+
+<!-- VIDEO MODALS -->
+<!-- Video Modal 1 -->
+<div id="video-modal-1" class="modal-overlay">
+  <div class="modal-content modal-video">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-video">
+      <h2 class="modal-title-video">Website Portfolio - Live Demo</h2>
+    </div>
+    <div class="modal-video-wrapper">
+      <iframe 
+        class="modal-iframe" 
+        src="https://www.youtube.com/embed/V5goJJD93iY?rel=0" 
+        title="Website Portfolio Demo" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</div>
+
+<!-- Video Modal 2 -->
+<div id="video-modal-2" class="modal-overlay">
+  <div class="modal-content modal-video">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-video">
+      <h2 class="modal-title-video">Website Edvent - Live Demo</h2>
+    </div>
+    <div class="modal-video-wrapper">
+      <iframe 
+        class="modal-iframe" 
+        src="https://www.youtube.com/embed/ivf1AfOGKqM" 
+        title="Website Edvent Demo" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</div>
+
+<!-- Video Modal 3 -->
+<div id="video-modal-3" class="modal-overlay">
+  <div class="modal-content modal-video modal-video-mobile">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-video">
+      <h2 class="modal-title-video">Masak Yuk App - Live Demo</h2>
+    </div>
+    <div class="modal-video-wrapper modal-video-wrapper-mobile">
+      <div class="phone-frame">
+        <iframe 
+          class="modal-iframe" 
+          src="https://www.youtube.com/embed/PFzcSmOuLxQ?rel=0&playsinline=1" 
+          title="Masak Yuk App Demo" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CERTIFICATE MODALS -->
+<!-- Certificate 1 Modal -->
+<div id="cert-modal-1" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">National Delegate of the Womenspirasi Summit</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">Indonesian Inspiration Ambassador</span>
+        <span class="cert-badge">2025</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/1.png" alt="Certificate 1" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 2 Modal -->
+<div id="cert-modal-2" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">2nd Place Winner – International Manara Project</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">UEA</span>
+        <span class="cert-badge">2026</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/2.jpeg" alt="Certificate 2" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 3 Modal -->
+<div id="cert-modal-3" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">2nd Place Winner – National DMI</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">Founder DMI</span>
+        <span class="cert-badge">2025</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/3.png" alt="Certificate 3" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 4 Modal -->
+<div id="cert-modal-4" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">2nd Place Winner – National Arabic News Reading Competition</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">UHAMKA</span>
+        <span class="cert-badge">2024</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/4.png" alt="Certificate 4" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 5 Modal -->
+<div id="cert-modal-5" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">Student Coordinator of Scholarship Administration Management</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">YPKAAR</span>
+        <span class="cert-badge">2024-2025</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/5.png" alt="Certificate 5" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 6 Modal -->
+<div id="cert-modal-6" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">International Scout Jamboree Volunteer</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">Gontor Modern Islamic Boarding School</span>
+        <span class="cert-badge">2025</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/6.png" alt="Certificate 6" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 7 Modal -->
+<div id="cert-modal-7" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">National Rabani MPR Semifinalist</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">Rabani Marketing</span>
+        <span class="cert-badge">2025</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/7.PNG" alt="Certificate 7" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 8 Modal -->
+<div id="cert-modal-8" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">Outstanding Student Awards 2024</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">Paramadina University</span>
+        <span class="cert-badge">2024</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/8.jpeg" alt="Certificate 8" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 9 Modal -->
+<div id="cert-modal-9" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">National Mental Health Day Seminar Committee</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">PIK-R Madina</span>
+        <span class="cert-badge">2024</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/9.png" alt="Certificate 9" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+<!-- Certificate 10 Modal -->
+<div id="cert-modal-10" class="modal-overlay">
+  <div class="modal-content modal-certificate">
+    <a href="#" class="modal-close">✕</a>
+    <div class="modal-header-cert">
+      <h2 class="modal-title-cert">Arabic Speech Participant</h2>
+      <div class="cert-meta">
+        <span class="cert-badge">UNJ</span>
+        <span class="cert-badge">2024</span>
+      </div>
+    </div>
+    <div class="modal-cert-wrapper">
+      <img src="../assets/ImageCertificates/10.png" alt="Certificate 10" class="modal-cert-image">
+    </div>
+  </div>
+</div>
+
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <div class="footer-brand">
+        <img src="../assets/logo-footer.png" alt="logo">
+        <h2>Nurul Izza</h2>
+      </div>
+
+      <p class="footer-desc">
+        Creating impactful digital experiences through design, development, and innovation.
+      </p>
+
+      <div class="footer-social">
+        <a href="#">🌐</a>
+        <a href="#">💼</a>
+        <a href="#">📷</a>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="footer-links">
+
+      <!-- Pages -->
+      <!-- Pages -->
+      <div>
+        <h3>Pages</h3>
+        <ul class="footer-list">
+          <li><a href="Home.html">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Portfolio.html">Portfolio</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Portfolio -->
+      <div>
+        <h3>Portfolio</h3>
+        <ul class="footer-list">
+          <li><a href="Portfolio.html">Projects</a></li>
+          <li><a href="Portfolio.html">Certificates</a></li>
+          <li><a href="Portfolio.html">Tech Stack</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3>Contact</h3>
+        <ul class="footer-list">
+          <li><a href="Contact.html">Get in Touch</a></li>
+          <li><a href="mailto:izzanurul215@gmail.com">Email Me</a></li>
+          <li><a href="https://linkedin.com/in/nrlizza" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.instagram.com/nuruliizzaaaa?igsh=NXExa3Z5OGdmbTdn&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © 2026 Nurul Izza. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>
